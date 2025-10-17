@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  scraper:
+    build: .
+    image: news-scraper:local
+    container_name: news_scraper
+    # Mount host output folder so artifacts are visible outside the container
+    volumes:
+      - ./output:/app/output
+    # Uncomment one of the command lines depending on what you want to run:
+    # command: ["python", "/app/news_scraper.py", "--no-date-filter"]
+    # command: ["python", "/app/news_scraper.py", "--site", "moneycontrol", "--no-date-filter", "--max-links", "40", "--dump-bad-html"]
+    tty: true

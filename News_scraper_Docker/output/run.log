@@ -1,0 +1,253 @@
+2025-10-17 08:07:37,644 INFO Found 12 /business/ article links on homepage
+2025-10-17 08:07:41,358 INFO Date mismatch (skip): https://indianexpress.com/article/business/trump-tariff-exports-to-us-dip-12-but-china-and-uae-cushion-blow-10309380/
+2025-10-17 08:07:43,494 INFO Date mismatch (skip): https://indianexpress.com/article/business/rbi-governor-malhotra-urges-central-banks-promote-cbdcs-stablecoins-10309697/
+2025-10-17 08:07:46,437 INFO Date mismatch (skip): https://indianexpress.com/article/business/epfo-funds-withdrawn-immediately-unemployed-10308770/
+2025-10-17 08:07:47,948 INFO Date mismatch (skip): https://indianexpress.com/article/business/china-rare-earth-squeeze-india-us-deal-finish-line-us-china-manoeuvres-10308077/
+2025-10-17 08:07:49,541 INFO Date mismatch (skip): https://indianexpress.com/article/business/room-for-further-cut-in-policy-rate-but-time-not-opportune-rbi-governor-10309235/
+2025-10-17 08:07:51,108 INFO Date mismatch (skip): https://indianexpress.com/article/business/indias-goods-exports-in-september-grows-6-despite-steep-us-tariffs-10308576/
+2025-10-17 08:07:52,891 INFO Date mismatch (skip): https://indianexpress.com/article/business/rbi-supervision-for-epfo-post-office-bank-on-cards-after-centres-nudge-10307395/
+2025-10-17 08:07:55,280 INFO Date mismatch (skip): https://indianexpress.com/article/business/after-world-bank-imf-also-cuts-indias-fy27-gdp-growth-forecast-by-20-bps-10306731/
+2025-10-17 08:07:58,197 INFO Date mismatch (skip): https://indianexpress.com/article/business/improve-production-processes-ashwini-vaishnaw-railway-10309142/
+2025-10-17 08:08:00,009 INFO Date mismatch (skip): https://indianexpress.com/article/business/railways-door-to-door-freight-services-logistics-costs-10307067/
+2025-10-17 08:08:02,072 INFO Date mismatch (skip): https://indianexpress.com/article/business/gst-council-approves-two-tier-tax-implemented-september-22-10228654/
+2025-10-17 08:08:02,073 INFO Done. Parsed articles: 12; saved to DB: 1
+2025-10-17 08:08:04,829 INFO Excel written: output/articles.xlsx (rows: 1)
+2025-10-17 08:11:31,340 INFO Found 12 /business/ article links on homepage
+2025-10-17 08:11:33,175 INFO Duplicate URL skipped: https://indianexpress.com/article/business/russian-oil-and-us-trade-talks-latest-trump-claim-frames-delhis-challenge-10311545/
+2025-10-17 08:11:52,275 INFO Done. Parsed articles: 12; saved to DB: 11
+2025-10-17 08:11:54,305 INFO Excel written: output/articles.xlsx (rows: 11)
+2025-10-17 08:52:02,089 INFO Found 125 /business/ article links on moneycontrol homepage
+2025-10-17 08:52:05,059 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/
+2025-10-17 08:52:07,582 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/economy/
+2025-10-17 08:52:10,777 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/companies/
+2025-10-17 08:52:15,213 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/mutual-funds/
+2025-10-17 08:52:17,484 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/
+2025-10-17 08:52:19,719 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/ipo/
+2025-10-17 08:52:22,204 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/startup/
+2025-10-17 08:52:25,088 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/
+2025-10-17 08:52:27,206 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/
+2025-10-17 08:52:29,570 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/stocks/
+2025-10-17 08:52:32,265 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/commodities/
+2025-10-17 08:52:36,653 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/income-tax-filing/
+2025-10-17 08:52:38,558 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/weak-global-cues-may-weigh-on-nifty-sensex-key-levels-to-watch-on-october-17-13620840.html
+2025-10-17 08:52:40,672 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/stocks/infosys-share-price-in-focus-after-q2-results-beat-estimates-brokerages-issue-buy-calls-on-it-stock-13620908.html
+2025-10-17 08:52:46,764 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/startup/zepto-expands-esop-pool-by-170-million-to-over-500-million-13620910.html
+2025-10-17 08:52:54,418 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/ipo/shark-tank-judge-peyush-bansal-nears-billionaire-status-with-lenskart-ipo-13620841.html
+2025-10-17 08:52:56,736 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/information-technology/ltimindtree-defers-pay-raise-again-50-employees-to-receive-hikes-in-january-rest-in-april-13620792.html
+2025-10-17 08:53:00,114 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-canara-hsbc-life-infosys-vikram-solar-wipro-jio-financial-sunteck-realty-biocon-jsw-energy-beml-ltimindtree-in-focus-on-17-october-13620752.html
+2025-10-17 08:53:04,417 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/gold-investment-schemes-bring-gold-jewellery-within-reach-but-read-terms-carefully-13620202.html
+2025-10-17 08:53:06,823 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-achieve-its-2025-peak-bank-nifty-break-records-before-diwali-13620805.html
+2025-10-17 08:53:08,517 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/commodities/gold-prices-today-on-oct-17-in-india-gold-at-all-time-high-in-global-trade-ahead-of-dhanteras-check-24k-22k-18k-gold-rates-across-india-13620824.html
+2025-10-17 08:53:10,569 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/daily-voice-equentis-cio-bullish-on-3-sectors-expects-rs-2-3-lakh-crore-ipo-wave-in-samvat-2082-13620808.html
+2025-10-17 08:53:12,353 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/asian-shares-dip-after-credit-woes-hit-wall-street-13620822.html
+2025-10-17 08:53:20,569 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/market-fireworks-ahead-of-diwali-fii-buying-crude-fall-push-bse-m-cap-close-to-record-levels-13620949.html
+2025-10-17 08:53:30,164 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/vedanta-taps-global-hedge-funds-to-back-rs-17-000-crore-bid-for-jaiprakash-associates-13620008.html
+2025-10-17 08:53:35,928 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/fiis-turn-net-buyers-pour-over-rs-3000-crore-into-indian-equities-in-seven-sessions-13618965.html
+2025-10-17 08:53:39,788 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/economy/india-to-launch-first-household-income-survey-in-over-five-decades-to-track-welfare-impact-13620020.html
+2025-10-17 08:53:44,298 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/fta-delayed-india-to-expand-preferential-trade-agreement-with-brazil-led-mercosur-govt-officials-13620171.html
+2025-10-17 08:53:46,623 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/ai-boom-may-face-reality-check-hard-assets-poised-for-further-gains-enam-s-manish-chokhani-13619318.html
+2025-10-17 08:53:49,022 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/how-stamp-duty-and-registration-charges-impact-property-cost-13619480.html
+2025-10-17 08:53:51,620 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/health-insurance-or-medical-corpus-which-is-the-smarter-choice-13615507.html
+2025-10-17 08:54:29,623 WARNING Fetch failed https://www.moneycontrol.com/news/business/personal-finance/massive-drop-in-indian-students-choosing-us-for-higher-education-as-visa-woes-and-costs-bite-13620085.html: HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Read timed out. (read timeout=20)
+2025-10-17 08:55:34,545 WARNING Fetch failed https://www.moneycontrol.com/news/business/personal-finance/insured-declared-value-in-motor-insurance-what-it-means-and-how-it-s-calculated-13615319.html: HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Read timed out.
+2025-10-17 08:55:46,101 WARNING Fetch failed https://www.moneycontrol.com/news/business/personal-finance/life-insurance-vs-health-insurance-what-s-the-real-difference-13615318.html: HTTPSConnectionPool(host='www.moneycontrol.com', port=443): Max retries exceeded with url: /news/business/personal-finance/life-insurance-vs-health-insurance-what-s-the-real-difference-13615318.html (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020330B35F10>: Failed to resolve 'www.moneycontrol.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-17 08:55:54,954 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/why-health-insurance-claims-get-rejected-and-how-to-avoid-it-13620158.html
+2025-10-17 08:55:57,144 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/dhanteras-2025-tax-guide-for-gold-jewellery-coins-gold-etfs-and-sgbs-13617571.html
+2025-10-17 08:56:24,353 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/epfo-launches-vishwas-scheme-to-cut-litigation-through-rationalised-penal-damages-13615163.html
+2025-10-17 11:08:14,046 INFO Found 112 /business/ article links on moneycontrol homepage
+2025-10-17 11:08:16,819 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/sensex-gains-400-pts-nifty-at-1-year-high-buying-in-heavyweight-stocks-among-key-factors-behind-market-rise-13621084.html
+2025-10-17 11:08:20,396 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/bank-nifty-hits-new-record-high-ahead-of-hdfc-icici-bank-q2-results-13621114.html
+2025-10-17 11:08:22,411 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/reliance-industries-q2-preview-retail-jio-o2c-strength-to-drive-earnings-growth-13619557.html
+2025-10-17 11:08:32,923 INFO Duplicate URL skipped: https://www.moneycontrol.com/news/business/markets/stock-market-live-sensex-nifty-50-share-price-gift-nifty-latest-updates-17-10-2025-liveblog-13620829.html
+2025-10-17 11:08:36,948 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/ipo/canara-hsbc-life-share-price-stock-lists-flat-at-ipo-price-on-nse-13621024.html
+2025-10-17 11:08:38,873 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/nestle-q2-fy26-promising-underlying-growth-amid-gst-led-disruption-13620962.html
+2025-10-17 11:08:40,583 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/moneycontrol-research/infosys-q2-fy26-steady-execution-overshadowed-by-weak-guidance-13620947.html
+2025-10-17 11:08:42,420 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/gold-investment-schemes-bring-gold-jewellery-within-reach-but-read-terms-carefully-13620202.html
+2025-10-17 11:08:44,912 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/ipo/shark-tank-judge-peyush-bansal-nears-billionaire-status-with-lenskart-ipo-13620841.html
+2025-10-17 11:08:50,636 INFO Duplicate URL skipped: https://www.moneycontrol.com/news/business/commodities/gold-silver-prcies-today-live-updates-gold-rate-silver-rate-in-india-dhanteras-muurat-ivestment-oct-17-liveblog-13620819.html
+2025-10-17 11:08:54,406 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/stocks/infosys-share-price-in-focus-after-q2-results-beat-estimates-brokerages-issue-buy-calls-on-it-stock-13620908.html
+2025-10-17 11:08:56,863 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/market-fireworks-ahead-of-diwali-fii-buying-crude-fall-push-bse-m-cap-close-to-record-levels-13620949.html
+2025-10-17 11:09:00,630 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/stocks/wipro-shares-crash-4-6-today-after-q2-results-top-loser-on-nifty-50-13621109.html
+2025-10-17 11:09:03,888 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/vedanta-taps-global-hedge-funds-to-back-rs-17-000-crore-bid-for-jaiprakash-associates-13620008.html
+2025-10-17 11:09:06,548 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/fiis-turn-net-buyers-pour-over-rs-3000-crore-into-indian-equities-in-seven-sessions-13618965.html
+2025-10-17 11:09:08,877 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/economy/india-to-launch-first-household-income-survey-in-over-five-decades-to-track-welfare-impact-13620020.html
+2025-10-17 11:09:11,262 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/fta-delayed-india-to-expand-preferential-trade-agreement-with-brazil-led-mercosur-govt-officials-13620171.html
+2025-10-17 11:09:13,688 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/ai-boom-may-face-reality-check-hard-assets-poised-for-further-gains-enam-s-manish-chokhani-13619318.html
+2025-10-17 11:09:16,724 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/tejas-wants-to-take-4g-5g-stack-global-eyes-new-deals-with-private-telcos-at-home-13620421.html
+2025-10-17 11:09:20,125 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/startup/rmg-ban-effect-winzo-forays-into-gold-investments-after-microdramas-ahead-of-dhanteras-13621003.html
+2025-10-17 11:09:22,525 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/dhanteras-2025-here-s-your-10-year-guide-to-building-a-10-tola-gold-corpus-13605229.html
+2025-10-17 11:09:24,873 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/how-stamp-duty-and-registration-charges-impact-property-cost-13619480.html
+2025-10-17 11:09:28,430 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/health-insurance-or-medical-corpus-which-is-the-smarter-choice-13615507.html
+2025-10-17 11:09:30,544 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/massive-drop-in-indian-students-choosing-us-for-higher-education-as-visa-woes-and-costs-bite-13620085.html
+2025-10-17 11:09:32,556 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/insured-declared-value-in-motor-insurance-what-it-means-and-how-it-s-calculated-13615319.html
+2025-10-17 11:09:34,409 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/life-insurance-vs-health-insurance-what-s-the-real-difference-13615318.html
+2025-10-17 11:09:36,665 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/dhanteras-2025-tax-guide-for-gold-jewellery-coins-gold-etfs-and-sgbs-13617571.html
+2025-10-17 11:09:38,655 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/epfo-launches-vishwas-scheme-to-cut-litigation-through-rationalised-penal-damages-13615163.html
+2025-10-17 11:09:41,396 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/wall-street-sells-off-as-trump-hits-china-with-more-tariffs-13610202.html
+2025-10-17 11:09:43,950 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/dow-s-p-500-manage-record-closing-highs-nasdaq-falls-in-volatile-session-13596798.html
+2025-10-17 11:09:45,616 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/information-technology/ltimindtree-defers-pay-raise-again-50-employees-to-receive-hikes-in-january-rest-in-april-13620792.html
+2025-10-17 11:09:47,490 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/our-us-workforce-requiring-sponsorship-for-immigration-is-a-minority-infosys-ceo-on-h-1b-visa-13613612.html
+2025-10-17 11:09:49,194 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/infosys-hires-12-000-freshers-in-first-half-on-track-to-hire-20-000-for-fy26-13620477.html
+2025-10-17 11:09:52,802 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/moneycontrol-pro-panorama-will-the-festive-season-sparkle-continue-13619390.html
+2025-10-17 11:09:54,520 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/commodities/gold-rallies-beyond-4-300-oz-set-for-best-week-in-five-years-13621082.html
+2025-10-17 11:09:57,308 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/asian-shares-dip-after-credit-woes-hit-wall-street-13620822.html
+2025-10-17 11:10:00,936 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/commodities/gold-climbs-to-record-on-us-china-tensions-and-fed-rate-cut-bets-13618883.html
+2025-10-17 11:10:06,088 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/iifl-finance-manappuram-other-gold-financier-stocks-rise-up-to-5-as-precious-metal-hits-fresh-lifetime-highs-13617911.html
+2025-10-17 11:10:08,149 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/bfsi-sector-doubles-coworking-footprint-signalling-shift-beyond-startups-13620067.html
+2025-10-17 11:10:10,863 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/naredco-elects-parveen-jain-as-president-and-dr-niranjan-hiranandani-as-chairman-13617924.html
+2025-10-17 11:10:13,269 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/godrej-properties-acquires-26-acre-land-in-bengaluru-for-rs-1-100-cr-housing-project-13616858.html
+2025-10-17 11:10:16,142 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/uprera-clears-projects-in-emerging-up-cities-including-ayodhya-and-jhansi-13614890.html
+2025-10-17 11:10:18,227 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/ranjan-pai-s-esencia-partners-buys-property-in-lavelle-road-for-rs-165-6-crore-13613118.html
+2025-10-17 11:10:21,222 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/mutual-funds/fiis-pare-stakes-in-adani-group-firms-offload-shares-worth-over-rs-7-000-crore-in-september-quarter-13614073.html
+2025-10-17 11:10:24,453 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/mutual-funds/mutual-funds-trim-cash-marginally-in-september-caution-persists-amid-market-swings-13613653.html
+2025-10-17 11:10:29,662 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/not-returns-but-trust-is-the-key-to-capital-market-success-sebi-s-tuhin-kanta-pandey-to-mf-trustees-13612937.html
+2025-10-17 11:10:31,863 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/getting-a-digital-loan-against-your-mutual-funds-made-simple-13601610.html
+2025-10-17 11:10:33,388 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/gifting-mutual-funds-made-easy-how-to-transfer-units-in-non-demat-mode-13596984.html
+2025-10-17 11:10:35,682 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/do-you-really-need-an-advisor-to-choose-the-right-mutual-funds-13582974.html
+2025-10-17 11:10:37,661 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/mutual-funds-seen-trimming-tech-bets-as-visa-fees-wage-pressures-darken-outlook-13566311.html
+2025-10-17 11:10:39,657 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/mutual-funds/mfs-erode-rs-13-000-crore-in-it-sell-off-after-trump-s-h-1b-visa-shock-13565128.html
+2025-10-17 11:10:41,492 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/why-health-insurance-claims-get-rejected-and-how-to-avoid-it-13620158.html
+2025-10-17 11:10:44,377 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/earnings/hdfc-life-s-q2-fy26-profit-rises-3-to-rs-448-crore-total-premium-up-15-yoy-13618091.html
+2025-10-17 11:10:46,181 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/how-to-compare-riders-and-add-ons-in-health-insurance-without-overspending-13615212.html
+2025-10-17 11:10:49,247 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/is-family-floater-health-insurance-cheaper-than-individual-covers-13612868.html
+2025-10-17 11:10:52,466 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/what-insurance-do-gig-workers-or-freelancers-in-india-really-need-13612513.html
+2025-10-17 11:10:54,680 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/gold-is-vishnu-fixed-income-is-cinderella-in-this-volatile-market-says-kotak-s-lakshmi-iyer-12959612.html
+2025-10-17 11:10:56,634 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/right-time-to-invest-in-fixed-income-for-stability-says-lic-mutual-funds-marzban-irani-11806581.html
+2025-10-17 11:10:59,326 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/how-to-get-the-best-from-your-fixed-income-investments-11753991.html
+2025-10-17 11:11:01,539 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/is-employer-annuity-taxed-as-salary-here-s-how-standard-deduction-applies-13619074.html
+2025-10-17 11:11:04,540 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/selling-your-old-house-here-is-how-to-choose-between-20-tax-with-indexation-or-12-5-without-indexation-to-reduce-capital-gains-liability-13616310.html
+2025-10-17 11:11:06,726 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/when-your-minor-child-starts-earning-who-pays-the-tax-13611482.html
+2025-10-17 11:11:09,459 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/gifting-shares-to-children-know-the-tax-rules-on-transfer-and-sale-13605815.html
+2025-10-17 11:11:12,109 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/missed-the-september-16-itr-deadline-here-s-how-you-can-still-file-your-return-and-what-it-means-13602806.html
+2025-10-17 11:11:14,226 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/are-gifts-to-your-wife-or-daughter-in-law-taxable-understanding-income-tax-rules-and-clubbing-provisions-13600209.html
+2025-10-17 11:11:16,996 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/tcs-layoffs-the-big-severance-and-the-bigger-tax-surprise-13597872.html
+2025-10-17 11:11:21,941 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/companies/hospitality-chain-chalet-hotels-to-use-global-tie-ups-even-as-it-adds-properties-under-premium-brand-athiva-13619303.html
+2025-10-17 11:11:24,499 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/startup/tcc-concept-acquires-95-18-in-pepperfry-for-rs-660-crore-13617560.html
+2025-10-17 11:11:29,280 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/stocks/keystone-realtors-promoters-to-sell-up-to-3-63-stake-via-ofs-floor-price-set-at-rs-550-per-share-13616545.html
+2025-10-17 11:11:32,992 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/rbi-s-gold-reserves-rose-more-than-19-billion-this-fiscal-amid-trump-tariffs-fed-rate-cut-bets-and-global-turmoil-13617625.html
+2025-10-17 11:11:35,674 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/commodities/harsh-goenka-charts-phenomenal-journey-of-the-worth-of-1-kg-gold-says-from-maruti-800-in-1990-to-land-rover-in-2025-13613280.html
+2025-10-17 11:11:37,874 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/commodities/expect-10-15-returns-from-gold-not-50-invesco-s-tahir-badshah-says-gold-price-rally-may-be-losing-steam-13612038.html
+2025-10-17 11:11:40,129 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/epfo-tightens-premature-final-settlement-rules-amid-rising-layoffs-full-pf-payout-only-after-12-months-of-job-loss-13614715.html
+2025-10-17 11:11:42,419 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/epfo-3-0-new-pf-withdrawal-rules-let-members-access-75-balance-early-premature-full-settlement-allowed-after-1-year-of-unemployment-13614718.html
+2025-10-17 11:11:44,333 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/retirement-planning-in-india-how-to-calculate-the-corpus-you-ll-need-13603908.html
+2025-10-17 11:11:47,299 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/sep-30-deadline-new-rules-tools-and-pfrda-clarifications-for-central-govt-employees-choosing-between-nps-ups-13585567.html
+2025-10-17 11:11:49,212 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/tips-for-first-time-education-loan-borrowers-in-india-13617645.html
+2025-10-17 11:11:51,309 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/when-savings-aren-t-enough-here-s-why-people-choose-personal-loans-13604503.html
+2025-10-17 11:11:53,487 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/what-happens-if-you-miss-an-emi-on-your-home-loan-13604181.html
+2025-10-17 11:11:56,065 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/how-to-choose-between-a-personal-loan-and-a-credit-card-for-urgent-expenses-13601529.html
+2025-10-17 11:11:59,004 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/rbi-holds-rates-lower-your-emi-smartly-with-these-steps-to-ease-the-home-loan-burden-13591655.html
+2025-10-17 11:12:01,787 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/womens-presence-in-a-sector-is-a-barometer-of-how-fair-the-business-is-housing-secretary-8166421.html
+2025-10-17 11:12:04,756 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/real-estate/delhi-draft-master-plan-2041-does-it-take-into-account-exigencies-such-as-covid-19-7086301.html
+2025-10-17 11:12:07,671 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/mutual-funds-join-hands-to-induct-50000-more-distributors-to-help-you-invest-better-6653731.html
+2025-10-17 11:12:11,150 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/want-to-quit-your-job-and-do-your-own-thing-5-factors-to-ponder-before-taking-the-plunge-5602311.html
+2025-10-17 11:12:13,437 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/gold-returns-25-so-far-this-year-should-you-buy-more-or-just-hold-5531281.html
+2025-10-17 11:12:16,138 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/ncr-may-be-reduced-in-size-for-better-management-protection-of-farmers-4829841.html
+2025-10-17 11:12:18,406 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/festive-savings-get-up-to-rs-7-000-off-on-flights-with-bobcard-across-multiple-travel-platforms-13609754.html
+2025-10-17 11:12:21,149 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/indigo-and-sbi-launch-co-branded-credit-card-right-choice-for-frequent-flyers-13583954.html
+2025-10-17 11:12:24,258 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/credit-card-cash-withdrawal-key-details-about-credit-card-cash-withdrawal-limit-fees-and-charges-you-need-to-know-13566917.html
+2025-10-17 11:12:26,708 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/top-credit-cards-compared-rewards-fees-features-and-more-13565768.html
+2025-10-17 11:12:30,433 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/tips-to-manage-foreign-currency-effectively-while-travelling-abroad-this-festive-season-13561095.html
+2025-10-17 11:12:32,638 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/5-credit-card-myths-you-shouldn-t-fall-for-13550593.html
+2025-10-17 11:12:35,991 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/personal-finance/amazon-pay-icici-credit-card-gets-a-makeover-forex-charges-cut-cashback-rules-tweaked-13541562.html
+2025-10-17 11:12:37,977 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-hdfc-bank-marico-bharat-forge-ujjivan-small-finance-bank-hindustan-unilever-ceat-and-others-on-october-17-13620793.html
+2025-10-17 11:12:40,256 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-adani-ports-cholamandalam-investment-prestige-estates-larsen-toubro-bajaj-finserv-and-others-on-october-16-13618785.html
+2025-10-17 11:12:43,061 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-dlf-sbi-life-insurance-td-power-systems-torrent-power-ireda-and-others-on-october-15-13616420.html
+2025-10-17 11:12:44,644 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/moneycontrol-research/gm-breweries-q2-fy26-stunning-earnings-show-on-low-key-expectations-13614249.html
+2025-10-17 11:12:46,843 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-borosil-renewables-godrej-properties-bajaj-auto-sbi-aditya-birla-capital-indian-bank-and-others-on-october-14-13613828.html
+2025-10-17 11:12:48,885 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/daily-voice-equentis-cio-bullish-on-3-sectors-expects-rs-2-3-lakh-crore-ipo-wave-in-samvat-2082-13620808.html
+2025-10-17 11:12:51,330 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/daily-voice-major-price-correction-in-gold-unlikely-amid-current-global-economic-environment-says-julius-baer-s-milind-muchhala-13618798.html
+2025-10-17 11:12:53,385 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/daily-voice-financials-industrials-capital-goods-auto-ancillaries-poised-to-deliver-superior-returns-by-next-diwali-says-fund-manager-13616449.html
+2025-10-17 11:12:55,675 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/daily-voice-market-has-solid-footing-at-home-not-overly-concerned-about-global-hiccups-says-whitespace-alpha-s-puneet-13613860.html
+2025-10-17 11:12:57,583 INFO Missing required fields (title/content/date) for https://www.moneycontrol.com/news/business/markets/weak-global-cues-may-weigh-on-nifty-sensex-key-levels-to-watch-on-october-17-13620840.html
+2025-10-17 11:25:16,914 INFO Found 10 /business/ article links on indianexpress homepage
+2025-10-17 11:25:21,889 INFO Duplicate URL skipped: https://indianexpress.com/article/business/russian-oil-and-us-trade-talks-latest-trump-claim-frames-delhis-challenge-10311545/
+2025-10-17 11:25:25,608 INFO Date mismatch (skip): https://indianexpress.com/article/business/rbi-governor-malhotra-urges-central-banks-promote-cbdcs-stablecoins-10309697/
+2025-10-17 11:25:33,069 INFO Date mismatch (skip): https://indianexpress.com/article/business/epfo-funds-withdrawn-immediately-unemployed-10308770/
+2025-10-17 11:25:38,376 INFO Date mismatch (skip): https://indianexpress.com/article/business/china-rare-earth-squeeze-india-us-deal-finish-line-us-china-manoeuvres-10308077/
+2025-10-17 11:25:43,800 INFO Date mismatch (skip): https://indianexpress.com/article/business/room-for-further-cut-in-policy-rate-but-time-not-opportune-rbi-governor-10309235/
+2025-10-17 11:25:47,445 INFO Date mismatch (skip): https://indianexpress.com/article/business/indias-goods-exports-in-september-grows-6-despite-steep-us-tariffs-10308576/
+2025-10-17 11:25:49,964 INFO Date mismatch (skip): https://indianexpress.com/article/business/rbi-supervision-for-epfo-post-office-bank-on-cards-after-centres-nudge-10307395/
+2025-10-17 11:25:55,888 INFO Date mismatch (skip): https://indianexpress.com/article/business/after-world-bank-imf-also-cuts-indias-fy27-gdp-growth-forecast-by-20-bps-10306731/
+2025-10-17 11:25:58,059 INFO Date mismatch (skip): https://indianexpress.com/article/business/improve-production-processes-ashwini-vaishnaw-railway-10309142/
+2025-10-17 11:26:00,465 INFO Date mismatch (skip): https://indianexpress.com/article/business/gst-council-approves-two-tier-tax-implemented-september-22-10228654/
+2025-10-17 11:26:00,466 INFO Done. Parsed articles: 10; saved to DB: 0
+2025-10-17 11:26:00,466 INFO No rows saved in this run — Excel not written.
+2025-10-17 11:26:00,470 INFO Skipped report: output/skipped.csv (rows: 0)
+2025-10-17 11:28:07,258 INFO Found 10 /business/ article links on indianexpress homepage
+2025-10-17 11:28:10,028 INFO Duplicate URL skipped: https://indianexpress.com/article/business/russian-oil-and-us-trade-talks-latest-trump-claim-frames-delhis-challenge-10311545/
+2025-10-17 11:28:16,091 INFO Duplicate URL skipped: https://indianexpress.com/article/business/rbi-governor-malhotra-urges-central-banks-promote-cbdcs-stablecoins-10309697/
+2025-10-17 11:28:20,726 INFO Duplicate URL skipped: https://indianexpress.com/article/business/epfo-funds-withdrawn-immediately-unemployed-10308770/
+2025-10-17 11:28:22,608 INFO Duplicate URL skipped: https://indianexpress.com/article/business/china-rare-earth-squeeze-india-us-deal-finish-line-us-china-manoeuvres-10308077/
+2025-10-17 11:28:25,156 INFO Duplicate URL skipped: https://indianexpress.com/article/business/room-for-further-cut-in-policy-rate-but-time-not-opportune-rbi-governor-10309235/
+2025-10-17 11:28:27,876 INFO Duplicate URL skipped: https://indianexpress.com/article/business/indias-goods-exports-in-september-grows-6-despite-steep-us-tariffs-10308576/
+2025-10-17 11:28:30,425 INFO Duplicate URL skipped: https://indianexpress.com/article/business/rbi-supervision-for-epfo-post-office-bank-on-cards-after-centres-nudge-10307395/
+2025-10-17 11:28:33,470 INFO Duplicate URL skipped: https://indianexpress.com/article/business/after-world-bank-imf-also-cuts-indias-fy27-gdp-growth-forecast-by-20-bps-10306731/
+2025-10-17 11:28:38,988 INFO Duplicate URL skipped: https://indianexpress.com/article/business/improve-production-processes-ashwini-vaishnaw-railway-10309142/
+2025-10-17 11:28:41,419 INFO Duplicate URL skipped: https://indianexpress.com/article/business/gst-council-approves-two-tier-tax-implemented-september-22-10228654/
+2025-10-17 11:28:41,420 INFO Done. Parsed articles: 10; saved to DB: 0
+2025-10-17 11:28:41,420 INFO No rows saved in this run — Excel not written.
+2025-10-17 11:28:41,423 INFO Skipped report: output/skipped_ie.csv (rows: 0)
+2025-10-17 11:28:51,761 INFO Found 40 /business/ article links on moneycontrol homepage
+2025-10-17 11:28:53,378 INFO Missing fields for https://www.moneycontrol.com/news/business/markets/sensex-gains-400-pts-nifty-at-1-year-high-buying-in-heavyweight-stocks-among-key-factors-behind-market-rise-13621084.html -> publication_date
+2025-10-17 11:28:55,670 INFO Missing fields for https://www.moneycontrol.com/news/business/markets/bank-nifty-hits-new-record-high-ahead-of-hdfc-icici-bank-q2-results-13621114.html -> publication_date
+2025-10-17 11:28:57,793 INFO Missing fields for https://www.moneycontrol.com/news/business/earnings/reliance-industries-q2-preview-retail-jio-o2c-strength-to-drive-earnings-growth-13619557.html -> publication_date
+2025-10-17 11:29:09,563 INFO Duplicate URL skipped: https://www.moneycontrol.com/news/business/markets/stock-market-live-sensex-nifty-50-share-price-gift-nifty-latest-updates-17-10-2025-liveblog-13620829.html
+2025-10-17 11:29:11,971 INFO Missing fields for https://www.moneycontrol.com/news/business/stocks/wipro-shares-crash-4-6-today-after-q2-results-top-loser-on-nifty-50-13621109.html -> publication_date
+2025-10-17 11:29:15,551 INFO Missing fields for https://www.moneycontrol.com/news/business/earnings/nestle-q2-fy26-promising-underlying-growth-amid-gst-led-disruption-13620962.html -> content
+2025-10-17 11:29:17,428 INFO Missing fields for https://www.moneycontrol.com/news/business/moneycontrol-research/infosys-q2-fy26-steady-execution-overshadowed-by-weak-guidance-13620947.html -> content
+2025-10-17 11:29:20,317 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/gold-investment-schemes-bring-gold-jewellery-within-reach-but-read-terms-carefully-13620202.html -> publication_date
+2025-10-17 11:29:24,023 INFO Missing fields for https://www.moneycontrol.com/news/business/earnings/market-fireworks-ahead-of-diwali-fii-buying-crude-fall-push-bse-m-cap-close-to-record-levels-13620949.html -> publication_date
+2025-10-17 11:29:29,345 INFO Missing fields for https://www.moneycontrol.com/news/business/ipo/shark-tank-judge-peyush-bansal-nears-billionaire-status-with-lenskart-ipo-13620841.html -> publication_date
+2025-10-17 11:29:40,765 INFO Duplicate URL skipped: https://www.moneycontrol.com/news/business/commodities/gold-silver-prcies-today-live-updates-gold-rate-silver-rate-in-india-dhanteras-muurat-ivestment-oct-17-liveblog-13620819.html
+2025-10-17 11:29:48,542 INFO Missing fields for https://www.moneycontrol.com/news/business/ipo/canara-hsbc-life-share-price-stock-lists-flat-at-ipo-price-on-nse-13621024.html -> publication_date
+2025-10-17 11:29:55,397 INFO Missing fields for https://www.moneycontrol.com/news/business/stocks/infosys-share-price-in-focus-after-q2-results-beat-estimates-brokerages-issue-buy-calls-on-it-stock-13620908.html -> publication_date
+2025-10-17 11:29:59,135 INFO Missing fields for https://www.moneycontrol.com/news/business/markets/diwali-stock-picks-2025-hdfc-securities-identifies-top-three-high-beta-rockets-to-fire-up-your-portfolio-13621153.html -> publication_date
+2025-10-17 11:30:02,640 INFO Missing fields for https://www.moneycontrol.com/news/business/stocks/accumulate-axis-bank-target-of-rs-1270-deven-choksey-13621133.html -> publication_date
+2025-10-17 11:30:06,209 INFO Missing fields for https://www.moneycontrol.com/news/business/earnings/mc-exclusive-even-die-hard-optimists-will-be-surprised-maran-govindasamy-on-where-value-still-hides-in-indian-markets-13621174.html -> publication_date
+2025-10-17 11:30:10,846 INFO Missing fields for https://www.moneycontrol.com/news/business/vedanta-taps-global-hedge-funds-to-back-rs-17-000-crore-bid-for-jaiprakash-associates-13620008.html -> publication_date
+2025-10-17 11:30:14,911 INFO Missing fields for https://www.moneycontrol.com/news/business/earnings/fiis-turn-net-buyers-pour-over-rs-3000-crore-into-indian-equities-in-seven-sessions-13618965.html -> publication_date
+2025-10-17 11:30:18,860 INFO Missing fields for https://www.moneycontrol.com/news/business/economy/india-to-launch-first-household-income-survey-in-over-five-decades-to-track-welfare-impact-13620020.html -> publication_date
+2025-10-17 11:30:22,128 INFO Missing fields for https://www.moneycontrol.com/news/business/fta-delayed-india-to-expand-preferential-trade-agreement-with-brazil-led-mercosur-govt-officials-13620171.html -> publication_date
+2025-10-17 11:30:26,386 INFO Missing fields for https://www.moneycontrol.com/news/business/markets/ai-boom-may-face-reality-check-hard-assets-poised-for-further-gains-enam-s-manish-chokhani-13619318.html -> publication_date
+2025-10-17 11:30:31,344 INFO Missing fields for https://www.moneycontrol.com/news/business/tejas-wants-to-take-4g-5g-stack-global-eyes-new-deals-with-private-telcos-at-home-13620421.html -> publication_date
+2025-10-17 11:30:36,090 INFO Missing fields for https://www.moneycontrol.com/news/business/startup/rmg-ban-effect-winzo-forays-into-gold-investments-after-microdramas-ahead-of-dhanteras-13621003.html -> publication_date
+2025-10-17 11:30:39,429 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/dhanteras-2025-here-s-your-10-year-guide-to-building-a-10-tola-gold-corpus-13605229.html -> publication_date
+2025-10-17 11:30:43,219 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/how-stamp-duty-and-registration-charges-impact-property-cost-13619480.html -> publication_date
+2025-10-17 11:30:48,097 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/health-insurance-or-medical-corpus-which-is-the-smarter-choice-13615507.html -> publication_date
+2025-10-17 11:30:52,002 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/massive-drop-in-indian-students-choosing-us-for-higher-education-as-visa-woes-and-costs-bite-13620085.html -> publication_date
+2025-10-17 11:30:56,619 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/insured-declared-value-in-motor-insurance-what-it-means-and-how-it-s-calculated-13615319.html -> publication_date
+2025-10-17 11:31:02,512 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/life-insurance-vs-health-insurance-what-s-the-real-difference-13615318.html -> publication_date
+2025-10-17 11:31:06,785 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/dhanteras-2025-tax-guide-for-gold-jewellery-coins-gold-etfs-and-sgbs-13617571.html -> publication_date
+2025-10-17 11:31:11,962 INFO Missing fields for https://www.moneycontrol.com/news/business/personal-finance/epfo-launches-vishwas-scheme-to-cut-litigation-through-rationalised-penal-damages-13615163.html -> publication_date
+2025-10-17 11:31:18,399 INFO Missing fields for https://www.moneycontrol.com/news/business/markets/wall-street-sells-off-as-trump-hits-china-with-more-tariffs-13610202.html -> publication_date
+2025-10-17 11:31:21,553 INFO Missing fields for https://www.moneycontrol.com/news/business/markets/dow-s-p-500-manage-record-closing-highs-nasdaq-falls-in-volatile-session-13596798.html -> publication_date
+2025-10-17 11:31:27,306 INFO Missing fields for https://www.moneycontrol.com/news/business/information-technology/ltimindtree-defers-pay-raise-again-50-employees-to-receive-hikes-in-january-rest-in-april-13620792.html -> publication_date
+2025-10-17 11:31:32,430 INFO Missing fields for https://www.moneycontrol.com/news/business/earnings/our-us-workforce-requiring-sponsorship-for-immigration-is-a-minority-infosys-ceo-on-h-1b-visa-13613612.html -> publication_date
+2025-10-17 11:31:35,705 INFO Missing fields for https://www.moneycontrol.com/news/business/earnings/infosys-hires-12-000-freshers-in-first-half-on-track-to-hire-20-000-for-fy26-13620477.html -> publication_date
+2025-10-17 11:31:39,334 INFO Missing fields for https://www.moneycontrol.com/news/business/moneycontrol-pro-panorama-will-the-festive-season-sparkle-continue-13619390.html -> publication_date
+2025-10-17 11:31:43,531 INFO Missing fields for https://www.moneycontrol.com/news/business/commodities/gold-rallies-beyond-4-300-oz-set-for-best-week-in-five-years-13621082.html -> publication_date
+2025-10-17 11:31:47,392 INFO Missing fields for https://www.moneycontrol.com/news/business/markets/asian-shares-dip-after-credit-woes-hit-wall-street-13620822.html -> publication_date
+2025-10-17 11:31:50,041 INFO Missing fields for https://www.moneycontrol.com/news/business/commodities/gold-climbs-to-record-on-us-china-tensions-and-fed-rate-cut-bets-13618883.html -> publication_date
+2025-10-17 11:31:50,219 INFO Done. Parsed articles: 2; saved to DB: 0
+2025-10-17 11:31:50,219 INFO No rows saved in this run — Excel not written.
+2025-10-17 11:31:50,223 INFO Skipped report: output/skipped_mc.csv (rows: 38)
+2025-10-17 11:31:50,224 INFO Missing fields summary: {'publication_date': 36, 'content': 2}
+2025-10-17 12:03:15,220 INFO Found 40 /business/ article links on moneycontrol homepage
+2025-10-17 12:03:27,541 INFO Duplicate URL skipped: https://www.moneycontrol.com/news/business/earnings/nestle-q2-fy26-promising-underlying-growth-amid-gst-led-disruption-13620962.html
+2025-10-17 12:03:30,792 INFO Duplicate URL skipped: https://www.moneycontrol.com/news/business/moneycontrol-research/infosys-q2-fy26-steady-execution-overshadowed-by-weak-guidance-13620947.html
+2025-10-17 12:04:57,948 INFO Done. Parsed articles: 40; saved to DB: 38
+2025-10-17 12:05:00,320 INFO Excel written: output/articles_mc.xlsx (rows: 38)
+2025-10-17 12:05:00,323 INFO Skipped report: output/skipped_mc.csv (rows: 0)
+2025-10-17 15:15:48,773 INFO Found 10 /business/ article links on indianexpress homepage
+2025-10-17 15:15:50,942 INFO Duplicate URL skipped: https://indianexpress.com/article/business/russian-oil-and-us-trade-talks-latest-trump-claim-frames-delhis-challenge-10311545/
+2025-10-17 15:15:55,561 INFO Duplicate URL skipped: https://indianexpress.com/article/business/trump-tariff-exports-to-us-dip-12-but-china-and-uae-cushion-blow-10309380/
+2025-10-17 15:15:57,241 INFO Duplicate URL skipped: https://indianexpress.com/article/business/rbi-governor-malhotra-urges-central-banks-promote-cbdcs-stablecoins-10309697/
+2025-10-17 15:16:00,296 INFO Duplicate URL skipped: https://indianexpress.com/article/business/epfo-funds-withdrawn-immediately-unemployed-10308770/
+2025-10-17 15:16:03,015 INFO Duplicate URL skipped: https://indianexpress.com/article/business/china-rare-earth-squeeze-india-us-deal-finish-line-us-china-manoeuvres-10308077/
+2025-10-17 15:16:05,563 INFO Duplicate URL skipped: https://indianexpress.com/article/business/room-for-further-cut-in-policy-rate-but-time-not-opportune-rbi-governor-10309235/
+2025-10-17 15:16:18,458 INFO Duplicate URL skipped: https://indianexpress.com/article/business/indias-goods-exports-in-september-grows-6-despite-steep-us-tariffs-10308576/
+2025-10-17 15:16:22,488 INFO Duplicate URL skipped: https://indianexpress.com/article/business/rbi-supervision-for-epfo-post-office-bank-on-cards-after-centres-nudge-10307395/
+2025-10-17 15:16:24,521 INFO Duplicate URL skipped: https://indianexpress.com/article/business/gst-council-approves-two-tier-tax-implemented-september-22-10228654/
+2025-10-17 15:16:24,522 INFO Done. Parsed articles: 10; saved to DB: 1
+2025-10-17 15:16:25,465 INFO Excel written: output/articles_ie.xlsx (rows: 1)
+2025-10-17 15:16:25,466 INFO Skipped report: output/skipped_ie.csv (rows: 0)
